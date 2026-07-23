@@ -65,7 +65,7 @@ task-management-app/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/task-management-app.git
+git clone https://github.com/RicardoE7/task-manager
 ```
 
 2. Open the project folder:

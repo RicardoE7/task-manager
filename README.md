@@ -68,11 +68,7 @@ task-management-app/
 git clone https://github.com/RicardoE7/task-manager
 ```
 
-2. Open the project folder:
-
-```bash
-cd task-management-app
-```
+2. Open the project folder
 
 3. Open `index.html` in your browser.
 
